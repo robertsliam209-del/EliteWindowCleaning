@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Elite Window Cleaning — Modesto, CA</title>
+<meta name="description" content="Elite Window Cleaning — streak‑free residential & storefront window cleaning in Modesto, CA. Call or text 209‑380‑9204 for a free quote." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#0b1220; --card:#0f172a; --ink:#e5eefc; --muted:#bcd0ee; --accent:#22d3ee; --ring:rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,rgba(56,189,248,.25),transparent),linear-gradient(180deg,#0a1220,#0a0f1b 40%,#0b1220); color:var(--ink); font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.container{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:linear-gradient(180deg,rgba(11,18,32,.9),rgba(11,18,32,.6));backdrop-filter:blur(8px);border-bottom:1px solid var(--ring);z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:900}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.14);padding:10px 14px;border-radius:999px;background:rgba(34,211,238,.1);color:#baf6ff;font-weight:700}
+.btn{display:inline-flex;gap:10px;align-items:center;border-radius:999px;padding:14px 20px;font-weight:700;border:1px solid var(--ring);text-decoration:none;color:var(--ink)}
+.btn.primary{background:var(--accent);color:#0b1220;border-color:transparent}
+.btn:hover{filter:brightness(1.06)}
+.grid{display:grid;gap:24px}
+.hero{padding:64px 0}
+.h1{font-size:clamp(32px,6vw,60px);line-height:1.05;margin:0 0 12px;font-weight:900}
+.lead{color:var(--muted);font-size:18px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid var(--ring);border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.card.pad{padding:18px}
+.kpis{display:flex;gap:20px;color:#dfe9ff;opacity:.9;flex-wrap:wrap}
+.kpis .k{display:flex;gap:8px;align-items:center}
+.section{padding:54px 0}
+.section h2{font-size:clamp(26px,4vw,40px);margin:0 0 10px;font-weight:900}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.item{display:flex;gap:12px}
+.item svg{opacity:.7}
+.compare{position:relative;overflow:hidden;border-radius:22px;background:#06101e}
+.compare .layer{position:absolute;inset:0}
+.compare input[type=range]{appearance:none;position:absolute;inset:0;width:100%;height:100%;background:transparent;cursor:ew-resize;z-index:3;}
+.compare input::-webkit-slider-thumb{appearance:none;width:0;height:0}
+.compare .bar{position:absolute;top:0;bottom:0;width:1px;background:rgba(255,255,255,.65);left:60%;z-index:4;}
+.compare .hint{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:12px;letter-spacing:.12em;color:#dde9ffb3;pointer-events:none;}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.review{padding:18px}
+.stars{color:#ffd76b}
+.pill{display:inline-flex;gap:6px;align-items:center;font-size:12px;color:#9de6f2;border:1px solid rgba(34,211,238,.4);background:rgba(34,211,238,.12);padding:6px 10px;border-radius:999px}
+.avatar{width:96px;height:96px;border-radius:999px;overflow:hidden;border:2px solid rgba(34,211,238,.6);background:linear-gradient(135deg,#155e75,#0f172a)}
+.small{font-size:14px;color:#c7d6ef}
+.footer{border-top:1px solid var(--ring);background:rgba(5,9,18,.6)}
+a{color:inherit}
+@media(min-width:900px){.hero .grid{grid-template-columns:1.1fr .9fr}}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<div class="brand"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12c5-1 6-7 9-7s4 6 9 7c-5 1-6 7-9 7s-4-6-9-7Z" stroke="#22d3ee" stroke-width="1.5"/><circle cx="12" cy="12" r="2.8" fill="#22d3ee"/></svg>
+<span>Elite Window Cleaning</span></div>
+<div class="hide-mobile">
+<a class="btn" href="#services">Services</a>
+<a class="btn" href="#audiences">Who We Serve</a>
+<a class="btn" href="#area">Service Area</a>
+<a class="btn" href="#contact">Contact</a>
+</div>
+<a class="badge" href="sms:2093809204?body=Hi%20Elite!%20Could%20I%20get%20a%20quick%20quote%3F">Call or Text 209‑380‑9204</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container grid">
+<div>
+<h1 class="h1">Crystal‑Clear Windows. <span style="color:var(--accent)">Instant Curb Appeal.</span></h1>
+<p class="lead">Stop staring through streaks. We deliver spotless, streak‑free glass that makes your home or storefront look brand new—guaranteed.</p>
+<div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+<a class="btn primary" href="sms:2093809204?body=Hi%20Elite!%20Could%20I%20get%20a%20quick%20quote%3F">Text</a>
+<a class="btn" href="tel:2093809204">Call</a>
+</div>
+<div class="kpis" style="margin-top:18px">
+<div class="k">⭐ 5‑Star Service</div>
+<div class="k">🛡️ Insured</div>
+<div class="k">⏱️ Fast Turnaround</div>
+</div>
+</div>
+<!-- BEFORE/AFTER -->
+<div class="card pad">
+<div class="compare" id="compare" style="position:relative;overflow:hidden;border-radius:22px;background:#06101e;height:320px;">
+<div class="layer" id="clean">
+<!-- Clean SVG scene (self-contained: no network needed) -->
+<svg viewBox="0 0 1400 900" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-label="Front Windows (clean)">
+<defs>
+<linearGradient id="wallC" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e8eef5"/><stop offset="100%" stop-color="#d7e0ea"/></linearGradient>
+<linearGradient id="skyC" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9ed0ff"/><stop offset="100%" stop-color="#eaf6ff"/></linearGradient>
+<linearGradient id="glossC" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff" stop-opacity=".25"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1400" height="900" fill="url(#wallC)"/>
+<g transform="translate(120,80)">
+<rect width="1160" height="740" rx="24" fill="#c7d5e3"/>
+<rect x="16" y="16" width="1128" height="708" rx="16" fill="#91a9bf"/>
+<rect x="32" y="32" width="1096" height="676" rx="14" fill="url(#skyC)"/>
+<g stroke="#ffffff66" stroke-width="6"><line x1="580" y1="32" x2="580" y2="724"/><line x1="32" y1="370" x2="1128" y2="370"/></g>
+<rect x="32" y="32" width="1096" height="676" rx="14" fill="url(#glossC)"/>
+</g>
+</svg>
+</div>
+<div class="layer" id="dirty" style="position:absolute;inset:0;clip-path:inset(0 40% 0 0);">
+<!-- Dirty SVG scene overlay -->
+<svg viewBox="0 0 1400 900" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-label="Front Windows (dirty)">
+<defs>
+<linearGradient id="wallD" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#cfd6df"/><stop offset="100%" stop-color="#c0c8d3"/></linearGradient>
+<linearGradient id="skyD" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#84b9e6"/><stop offset="100%" stop-color="#d7e7f7"/></linearGradient>
+<filter id="grime"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"/><feColorMatrix type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 -0.6"/><feGaussianBlur stdDeviation="1"/></filter>
+</defs>
+<rect width="1400" height="900" fill="url(#wallD)"/>
+<g transform="translate(120,80)" filter="saturate(.85) contrast(.9) brightness(.9)">
+<rect width="1160" height="740" rx="24" fill="#b7c3cf"/>
+<rect x="16" y="16" width="1128" height="708" rx="16" fill="#8398aa"/>
+<rect x="32" y="32" width="1096" height="676" rx="14" fill="url(#skyD)"/>
+<g stroke="#ffffff44" stroke-width="6"><line x1="580" y1="32" x2="580" y2="724"/><line x1="32" y1="370" x2="1128" y2="370"/></g>
+</g>
+<g opacity=".55" style="mix-blend-mode:multiply"><rect x="120" y="80" width="1160" height="740" rx="16" fill="#6b7280" filter="url(#grime)"/></g>
+<g opacity=".35">
+<path d="M 0 0 C 20 40, 10 100, 20 900" stroke="#111827" stroke-width="1.3" fill="none"/>
+<path d="M 60 0 C 70 40, 50 100, 60 900" stroke="#111827" stroke-width="1.3" fill="none"/>
+<path d="M 120 0 C 130 40, 110 100, 120 900" stroke="#111827" stroke-width="1.3" fill="none"/>
+</g>
+</svg>
+</div>
+<div class="bar" id="bar" style="position:absolute;top:0;bottom:0;width:3px;background:#fff;left:60%;z-index:4;"></div>
+<div class="hint" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:12px;letter-spacing:.12em;color:#dde9ffb3;pointer-events:none;">DRAG ↔</div>
+<input type="range" min="0" max="100" value="60" id="slider" aria-label="Slide to compare before/after" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;" />
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+<div class="container">
+<h2>Services</h2>
+<div class="list">
+<div class="card pad item"><div>🏠</div><div><strong>Residential Window Cleaning</strong><ul class="small"><li>Interior & exterior glass</li><li>Screens & tracks detailed</li><li>Hard‑water spot removal</li></ul></div></div>
+<div class="card pad item"><div>🏪</div><div><strong>Storefront & Commercial</strong><ul class="small"><li>Weekly/bi‑weekly maintenance</li><li>Pre‑opening shine, spotless doors</li><li>Ladder‑safe, insured, discreet</li></ul></div></div>
+<div class="card pad item"><div>🏢</div><div><strong>Move‑In / Move‑Out</strong><ul class="small"><li>Realtors & property managers</li><li>Photo‑ready listings</li><li>Flexible timelines</li></ul></div></div>
+<div class="card pad item"><div>✨</div><div><strong>Extras</strong><ul class="small"><li>Mirrors, shower glass, skylights</li><li>Screen washing & re‑mesh</li><li>Solar panel rinse</li></ul></div></div>
+</div>
+</div>
+</section>
+
+<!-- AUDIENCES -->
+<section id="audiences" class="section">
+<div class="container">
+<h2>Perfect For</h2>
+<div class="list">
+<div class="card pad item"><div>👪</div><div><strong>Homeowners</strong><div class="small">Boost curb appeal, enjoy clearer views, and protect your glass.</div></div></div>
+<div class="card pad item"><div>🛍️</div><div><strong>Storefronts</strong><div class="small">Look spotless for customers—entrances, doors, and display glass.</div></div></div>
+<div class="card pad item"><div>📸</div><div><strong>Realtors & PMs</strong><div class="small">Make listings pop with streak‑free windows that photograph beautifully.</div></div></div>
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section class="section">
+<div class="container">
+<h2>How It Works</h2>
+<div class="list">
+<div class="card pad">1) Call or Text 209‑380‑9204</div>
+<div class="card pad">2) We schedule a free in‑person quote</div>
+</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="section">
+<div class="container">
+<h2>Neighbors Love the Results</h2>
+
+<div class="card pad" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+<div class="avatar"><img src="https://i.ibb.co/zhrWVRFY/IMG-F2708-B85-CE8-F-40-BC-A0-F0-923-EA4875748.jpg" alt="Liam — Lead Tech" style="width:100%;height:100%;object-fit:cover" /></div>
+<div style="flex:1 1 320px">
+<div class="pill">Owner</div>
+<h3 style="margin:.4rem 0 0 0">Liam — Owner</h3>
+<p class="small">I’m the guy who shows up to your door. I’ll walk the property with you, protect floors and frames, and give you a clear, fair price on the spot.</p>
+<div class="stars">★★★★★</div>
+</div>
+<a class="btn primary" href="sms:2093809204?body=Hi%20Liam!%20Can%20you%20quote%20my%20windows%3F">Text Liam</a>
+</div>
+
+<div class="reviews" style="margin-top:18px">
+<div class="card pad review"><div class="stars">★★★★★</div><div class="small">“Booked the night before my baby shower—he squeezed us in and the sliders looked invisible in the photos.”<br/><strong>Kara M.</strong> • Village One, Modesto</div></div>
+<div class="card pad review"><div class="stars">★★★★★</div><div class="small">“Showed up early, taped off my wood sills, cleaned the tracks and screens—no upsell nonsense.”<br/><strong>Don P.</strong> • Riverbank (Crossroads)</div></div>
+<div class="card pad review"><div class="stars">★★★★★</div><div class="small">“We do weekly storefronts. He’s quick before opening and the entry doors finally don’t show handprints.”<br/><strong>Jasmine R.</strong> • Salida</div></div>
+<div class="card pad review"><div class="stars">★★★★★</div><div class="small">“Hard‑water spots on our patio door are gone. Sunroom is bright again. Worth every dollar.”<br/><strong>Tim & Lani</strong> • College Area</div></div>
+<div class="card pad review"><div class="stars">★★★★★</div><div class="small">“Texted photos, got a price in 10 minutes, and he was careful around our toddler’s play area.”<br/><strong>Miguel A.</strong> • Ceres</div></div>
+<div class="card pad review"><div class="stars">★★★★★</div><div class="small">“Listed our rental—windows photographed crystal clear and we had multiple offers that weekend.”<br/><strong>Sofia G.</strong> • Turlock</div></div>
+<div class="card pad review"><div class="stars">★★★★★</div><div class="small">“Professional, ladder‑safe, and wiped the frames. Left the place cleaner than he found it.”<br/><strong>R. Patel</strong> • Ripon</div></div>
+<div class="card pad review"><div class="stars">★★★★★</div><div class="small">“We’ve tried a few cleaners for our cafe. He’s the only one who actually polishes the door edges.”<br/><strong>Ethan C.</strong> • Downtown Modesto</div></div>
+<div class="card pad review"><div class="stars">★★★★★</div><div class="small">“Text updates, before/after pics, and the screens finally breathe again. Rebooking for spring.”<br/><strong>Shelly B.</strong> • Sylvan Meadows</div></div>
+</div>
+</div>
+</section>
+
+<!-- AREA -->
+<section id="area" class="section">
+<div class="container">
+<h2>Proudly Serving Modesto & Nearby</h2>
+<p class="small">Based near Johansson High in Modesto, CA. We service Modesto, Empire, Riverbank, Salida, Ceres, Ripon, and Turlock.</p>
+<div class="card pad" style="display:grid;gap:18px;grid-template-columns:2fr 1fr">
+<div class="card" style="height:260px;border-radius:14px;background:radial-gradient(circle at 50% 50%, rgba(34,211,238,.35), rgba(12,74,110,.12) 60%, transparent 75%);border:1px solid var(--ring);"></div>
+<div class="small"><div>📍 Modesto (home base)</div><div>📍 Empire • Riverbank • Salida</div><div>📍 Ceres • Ripon • Turlock</div></div>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+<div class="container">
+<div class="card pad" style="padding:24px 28px;background:linear-gradient(135deg,rgba(34,211,238,.12),rgba(2,6,23,.2))">
+<div class="grid" style="grid-template-columns:1.5fr 1fr;align-items:center">
+<div>
+<h3 style="margin:0 0 6px;font-size:30px">Call or Text for a Free In‑Person Quote</h3>
+<p class="small">We’ll come out for a quick walk‑through and give you an on‑the‑spot quote—no upsell games.</p>
+</div>
+<div style="display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap;align-items:center">
+<span class="badge" style="background:rgba(34,211,238,.12)">209‑380‑9204</span>
+<a class="btn" href="tel:2093809204">Call</a>
+<a class="btn primary" href="sms:2093809204?body=Hi%20Elite!%20I'd%20like%20to%20schedule%20a%20free%20quote.">Text</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer id="contact" class="footer">
+<div class="container" style="padding:26px 0">
+<div class="grid" style="grid-template-columns:1fr 1fr;gap:18px">
+<div>
+<div class="brand"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12c5-1 6-7 9-7s4 6 9 7c-5 1-6 7-9 7s-4-6-9-7Z" stroke="#22d3ee" stroke-width="1.4"/><circle cx="12" cy="12" r="2.4" fill="#22d3ee"/></svg>
+<strong>Elite Window Cleaning</strong></div>
+<div class="small">Modesto, California • Insured • Streak‑Free Guarantee</div>
+</div>
+<div style="text-align:right;display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap">
+<a class="btn" href="tel:2093809204">Call</a>
+<a class="btn primary" href="sms:2093809204?body=Hi%20Elite!%20Could%20I%20get%20a%20quick%20quote%3F">Text</a>
+</div>
+</div>
+<div class="small" style="opacity:.6;margin-top:10px">© <span id="year"></span> Elite Window Cleaning. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+// Before/After slider logic (drag anywhere)
+const slider = document.getElementById('slider');
+const dirty = document.getElementById('dirty');
+const bar = document.getElementById('bar');
+const cmp = document.getElementById('compare');
+function setSplit(v){
+const pct = Math.max(0, Math.min(100, Number(v)));
+if(dirty){ dirty.style.clipPath = `inset(0 ${100-pct}% 0 0)`; }
+if(bar){ bar.style.left = pct + '%'; }
+}
+function clientXToPct(e){
+const rect = cmp.getBoundingClientRect();
+const x = Math.min(Math.max((e.clientX||0)-rect.left, 0), rect.width);
+return Math.round((x/rect.width)*100);
+}
+setSplit(slider && slider.value ? slider.value : 60);
+if(slider){ slider.addEventListener('input', e => setSplit(e.target.value)); }
+if(cmp){
+cmp.addEventListener('pointerdown', e=>{ try{ cmp.setPointerCapture(e.pointerId); }catch{} const p=clientXToPct(e); if(slider){ slider.value=p; } setSplit(p); });
+cmp.addEventListener('pointermove', e=>{ if(e.buttons){ const p=clientXToPct(e); if(slider){ slider.value=p; } setSplit(p); }});
+}
+
+// year
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
